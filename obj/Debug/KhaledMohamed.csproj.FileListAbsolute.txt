@@ -1,0 +1,14 @@
+F:\New folder (8)\bin\Debug\KhaledMohamed.exe.config
+F:\New folder (8)\bin\Debug\KhaledMohamed.exe
+F:\New folder (8)\bin\Debug\KhaledMohamed.pdb
+F:\New folder (8)\obj\Debug\KhaledMohamed.csproj.AssemblyReference.cache
+F:\New folder (8)\obj\Debug\KhaledMohamed.Franko.FrankoNpcControl.resources
+F:\New folder (8)\obj\Debug\KhaledMohamed.Properties.Resources.resources
+F:\New folder (8)\obj\Debug\KhaledMohamed.Controlpanel.resources
+F:\New folder (8)\obj\Debug\KhaledMohamed.LevelControl.resources
+F:\New folder (8)\obj\Debug\KhaledMohamed.NpcCreator.resources
+F:\New folder (8)\obj\Debug\KhaledMohamed.csproj.GenerateResource.cache
+F:\New folder (8)\obj\Debug\KhaledMohamed.csproj.CoreCompileInputs.cache
+F:\New folder (8)\obj\Debug\KhaledMo.204DE25A.Up2Date
+F:\New folder (8)\obj\Debug\KhaledMohamed.exe
+F:\New folder (8)\obj\Debug\KhaledMohamed.pdb
